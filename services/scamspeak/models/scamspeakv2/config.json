@@ -1,0 +1,11 @@
+{
+  "base_model": "bert-base-uncased",
+  "max_sequence_length": 128,
+  "batch_size": 32,
+  "learning_rate": 2e-05,
+  "epochs": 5,
+  "warmup_steps": 500,
+  "weight_decay": 0.01,
+  "dropout_rate": 0.3,
+  "device": "cuda"
+}
